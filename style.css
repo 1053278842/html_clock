@@ -6,6 +6,7 @@ body{
     height: 100%;
     margin: 0;
     position: absolute;
+    overflow: hidden;
 
 }
 div{
@@ -13,11 +14,12 @@ div{
 }
 
 img{
-    filter: url(#change);
+    /* filter: url(#change); */
     width: 30%;
     position: absolute;
+    overflow: hidden;
     top: 200px;
-    left: 700px;
+    left: 35%;
     transform-origin: 50% 55.8%;
 }
 .imgFather{

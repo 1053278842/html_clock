@@ -124,7 +124,7 @@ function changeMode(){
     }
     mode=!mode;
 }
-window.onload=gunRotateS();
+window.onload=function(){ gunRotateS(); mb.style.opacity=0; };
 
 function SwitchToCurrentTime(component){
     ///
@@ -175,18 +175,18 @@ function setComponentOn_Off(bool){
     clock_gun4.lerp_On_Off=bool;
 }
 function ChangeImg(){
-    clock_gun.obj.src="newTIme/sz.png";
-    clock_gun2.obj.src="newTIme/szz.png";
-    clock_gun3.obj.src="newTIme/mz.png";
-    clock_gun4.obj.src="newTIme/hmz.png";
+    clock_gun.obj.src="newTime/sz.png";
+    clock_gun2.obj.src="newTime/szz.png";
+    clock_gun3.obj.src="newTime/mz.png";
+    clock_gun4.obj.src="newTime/hmz.png";
     /////////////////
-    // clock_b_out1.obj.src="newTIme/5h.png";
-    clock_b_out2.obj.src="newTIme/5.5h.png";
-    clock_out1.obj.src="newTIme/5h.png";
-    clock_out2.obj.src="newTIme/3h.png";
-    clock_out3.obj.src="newTIme/4h.png";
-    clock_out4.obj.src="newTIme/2h.png";
-    clock_in.obj.src="newTIme/1h.png";
+    // clock_b_out1.obj.src="newTime/5h.png";
+    clock_b_out2.obj.src="newTime/5.5h.png";
+    clock_out1.obj.src="newTime/5h.png";
+    clock_out2.obj.src="newTime/3h.png";
+    clock_out3.obj.src="newTime/4h.png";
+    clock_out4.obj.src="newTime/2h.png";
+    clock_in.obj.src="newTime/1h.png";
 }
 
 function StartTime(){
