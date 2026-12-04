@@ -124,7 +124,7 @@ function changeMode(){
     }
     mode=!mode;
 }
-window.onload=function(){ gunRotateS(); mb.style.opacity=0; };
+window.onload=gunRotateS();
 
 function SwitchToCurrentTime(component){
     ///

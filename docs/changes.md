@@ -9,7 +9,7 @@
 | `index.html` 引用 `time/内圈.png`，目录是 `Time/` | 改成 `Time/内圈.png`，Linux/macOS 下不再裂图 |
 | `Go.js` 里写 `newTIme/...`，目录是 `newTime/` | 统一成 `newTime/` |
 | 图片用 `left: 700px` 固定定位，窄窗口会被挤到右边 | 改成 `left: 35%`，配合 `width: 30%` 让时钟居中 |
-| 首屏被 `mb.png` 全黑蒙版盖住，要等点击才显示 | `window.onload` 里把蒙版透明度设为 0，打开就能看到时钟 |
+| 首屏的黑色蒙版 | 保留原样：黑底 + 一圈白边是作者要的效果，没有改 |
 | `filter: url(#change)` 引用的 SVG 被注释掉了 | 注释掉这条 filter，避免浏览器把图层过滤成黑块 |
 | 页面高度溢出出现滚动条 | `body` 加 `overflow: hidden` |
 
